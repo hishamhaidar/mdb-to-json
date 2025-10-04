@@ -1,0 +1,29 @@
+{
+  "name": "mdb-to-json",
+  "version": "1.0.0",
+  "type": "module",
+  "main": "index.js",
+  "description": "A Node.js utility to convert Microsoft Access database (.mdb) files to JSON format with memory optimization",
+  "keywords": ["mdb", "access", "database", "json", "converter", "microsoft-access"],
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "convert": "node index.js",
+    "start": "node index.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/yourusername/mdb-to-json.git"
+  },
+  "bugs": {
+    "url": "https://github.com/yourusername/mdb-to-json/issues"
+  },
+  "homepage": "https://github.com/yourusername/mdb-to-json#readme",
+  "author": "",
+  "license": "ISC",
+  "engines": {
+    "node": ">=14.0.0"
+  },
+  "dependencies": {
+    "mdb-reader": "^3.1.0"
+  }
+}
